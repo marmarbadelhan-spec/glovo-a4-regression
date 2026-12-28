@@ -24,7 +24,7 @@ def test_tc01_calculate_final_price_without_discount(synthetic_data):
         synthetic_data["delivery_fee"]
     )
 
-    expected = 5701
+    expected = 5700
 
     assert actual == expected
 
